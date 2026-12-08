@@ -1,0 +1,1289 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_hr_employee
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: id\n"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "# Certificate"
+msgstr "No. Sertifikat"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Academic Information"
+msgstr "Informasi Akademik"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Academics"
+msgstr "Akademik"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__message_needaction
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__message_needaction
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__message_needaction
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__message_needaction
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__message_needaction
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__message_needaction
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__message_needaction
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__message_needaction
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__message_needaction
+msgid "Action Needed"
+msgstr "Perlu Tindakan"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__active
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__active
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__active
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__active
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__active
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__active
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__active
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__active
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__activity_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__activity_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__activity_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__activity_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__activity_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__activity_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__activity_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__activity_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__activity_state
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__activity_state
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__activity_state
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__activity_state
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__activity_state
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__activity_state
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__activity_state
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__activity_state
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_view_form
+msgid "Address"
+msgstr "Alamat"
+
+#. module: ssi_hr_employee
+#: model:employee_competency,name:ssi_hr_employee.demo_employee_competency_analytical_thinking
+msgid "Analytical Thinking"
+msgstr "Berpikir Analitis"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_hr_employee
+#: model:ir.model,name:ssi_hr_employee.model_hr_employee_base
+msgid "Basic Employee"
+msgstr "Karyawan Dasar"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Certification"
+msgstr "Sertifikasi"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Certifications"
+msgstr "Sertifikasi"
+
+#. module: ssi_hr_employee
+#: model:employee_competency,name:ssi_hr_employee.demo_employee_competency_change_management
+msgid "Change Management"
+msgstr "Manajemen Perubahan"
+
+#. module: ssi_hr_employee
+#: model:hr.job_grade,name:ssi_hr_employee.hr_job_grade_demo31
+msgid "Chief Officer Junior"
+msgstr "Chief Officer Junior"
+
+#. module: ssi_hr_employee
+#: model:hr.job_grade,name:ssi_hr_employee.hr_job_grade_demo32
+msgid "Chief Officer Senior"
+msgstr "Chief Officer Senior"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Citizenship"
+msgstr "Kewarganegaraan"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__legal_city
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__legal_city
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__legal_city
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_view_form
+msgid "City"
+msgstr "Kota"
+
+#. module: ssi_hr_employee
+#: model:employee_competency,name:ssi_hr_employee.demo_employee_competency_client_focus
+msgid "Client Focus"
+msgstr "Fokus pada Klien"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__code
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__code
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__code
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__code
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__code
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__code
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__code
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__code
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__code
+msgid "Code"
+msgstr "Kode"
+
+#. module: ssi_hr_employee
+#: model:employee_skill,name:ssi_hr_employee.demo_employee_skill_communication
+msgid "Communication"
+msgstr "Komunikasi"
+
+#. module: ssi_hr_employee
+#: model:ir.ui.menu,name:ssi_hr_employee.employee_competency_menu
+msgid "Competencies"
+msgstr "Kompetensi"
+
+#. module: ssi_hr_employee
+#: model:hr.employment_status,name:ssi_hr_employee.hr_employment_status_demo2
+msgid "Contract"
+msgstr "Kontrak"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__date_contract_end
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__date_contract_end
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__date_contract_end
+msgid "Contract End Date"
+msgstr "Tanggal Berakhir Kontrak"
+
+#. module: ssi_hr_employee
+#: code:addons/ssi_hr_employee/models/hr_employee.py:0
+#, python-format
+msgid "Contract End Date must be greater than Contract Start Date"
+msgstr "Tanggal Berakhir Kontrak harus lebih besar dari Tanggal Mulai Kontrak"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__date_contract_start
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__date_contract_start
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__date_contract_start
+msgid "Contract Start Date"
+msgstr "Tanggal Mulai Kontrak"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__legal_country_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__legal_country_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__legal_country_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_view_form
+msgid "Country"
+msgstr "Negara"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__create_date
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__create_date
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__create_date
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__create_date
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__create_date
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__create_date
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__create_date
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__create_date
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_hr_employee
+#: model:employee_competency,name:ssi_hr_employee.demo_employee_competency_creativity
+msgid "Creativity"
+msgstr "Kreativitas"
+
+#. module: ssi_hr_employee
+#: model:employee_skill,name:ssi_hr_employee.demo_employee_skill_data_analysis
+msgid "Data Analysis"
+msgstr "Analisis Data"
+
+#. module: ssi_hr_employee
+#: model:employee_competency,name:ssi_hr_employee.demo_employee_competency_decision_making
+msgid "Decision Making"
+msgstr "Pengambilan Keputusan"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Dependant"
+msgstr "Tanggungan"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__display_name
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__display_name
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__display_name
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__display_name
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job__display_name
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__display_name
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__display_name
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__display_name
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__display_name
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__display_name
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_hr_employee
+#: model:employee_competency,name:ssi_hr_employee.demo_employee_competency_emotional_intelligence
+msgid "Emotional Intelligence"
+msgstr "Kecerdasan Emosional"
+
+#. module: ssi_hr_employee
+#: model:ir.actions.act_window,name:ssi_hr_employee.employee_competency_action
+msgid "Employee Competencies"
+msgstr "Kompetensi Karyawan"
+
+#. module: ssi_hr_employee
+#: model:ir.model,name:ssi_hr_employee.model_employee_competency
+#: model:res.groups,name:ssi_hr_employee.employee_competency_group
+msgid "Employee Competency"
+msgstr "Kompetensi Karyawan"
+
+#. module: ssi_hr_employee
+#: model:ir.model,name:ssi_hr_employee.model_employee_skill
+#: model:res.groups,name:ssi_hr_employee.employee_skill_group
+msgid "Employee Skill"
+msgstr "Keahlian Karyawan"
+
+#. module: ssi_hr_employee
+#: model:ir.actions.act_window,name:ssi_hr_employee.employee_skill_action
+msgid "Employee Skills"
+msgstr "Keahlian Karyawan"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Employee's Name"
+msgstr "Nama Karyawan"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Employer"
+msgstr "Pemberi Kerja"
+
+#. module: ssi_hr_employee
+#: model:ir.actions.act_window,name:ssi_hr_employee.hr_employment_status_action
+#: model:ir.model,name:ssi_hr_employee.model_hr_employment_status
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__employment_status_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__employment_status_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__employment_status_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__name
+#: model:ir.ui.menu,name:ssi_hr_employee.hr_employment_status_menu
+#: model:res.groups,name:ssi_hr_employee.hr_employment_status_group
+msgid "Employment Status"
+msgstr "Status Kepegawaian"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Experiences"
+msgstr "Pengalaman"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_competency__activity_type_icon
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_skill__activity_type_icon
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_employment_status__activity_type_icon
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family__activity_type_icon
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_grade__activity_type_icon
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_level__activity_type_icon
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade__activity_type_icon
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade_category__activity_type_icon
+#: model:ir.model.fields,help:ssi_hr_employee.field_job_description__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font awesome mis. fa-tasks"
+
+#. module: ssi_hr_employee
+#: model:hr.job_grade_category,name:ssi_hr_employee.hr_job_grade_category_demo1
+msgid "Grade 1"
+msgstr "Grade 1"
+
+#. module: ssi_hr_employee
+#: model:hr.job_grade_category,name:ssi_hr_employee.hr_job_grade_category_demo2
+msgid "Grade 2"
+msgstr "Grade 2"
+
+#. module: ssi_hr_employee
+#: model:hr.job_grade_category,name:ssi_hr_employee.hr_job_grade_category_demo3
+msgid "Grade 3"
+msgstr "Grade 3"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_job_family_level_view_search
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_job_family_view_search
+msgid "Group By"
+msgstr "Kelompokkan Berdasarkan"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job__id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_competency__activity_exception_icon
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_skill__activity_exception_icon
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_employment_status__activity_exception_icon
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family__activity_exception_icon
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_grade__activity_exception_icon
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_level__activity_exception_icon
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade__activity_exception_icon
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade_category__activity_exception_icon
+#: model:ir.model.fields,help:ssi_hr_employee.field_job_description__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menunjukkan aktivitas pengecualian."
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_competency__message_needaction
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_competency__message_unread
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_skill__message_needaction
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_skill__message_unread
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_employment_status__message_needaction
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_employment_status__message_unread
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family__message_needaction
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family__message_unread
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_grade__message_needaction
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_grade__message_unread
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_level__message_needaction
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_level__message_unread
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade__message_needaction
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade__message_unread
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade_category__message_needaction
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade_category__message_unread
+#: model:ir.model.fields,help:ssi_hr_employee.field_job_description__message_needaction
+#: model:ir.model.fields,help:ssi_hr_employee.field_job_description__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_competency__message_has_error
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_skill__message_has_error
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_employment_status__message_has_error
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family__message_has_error
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_grade__message_has_error
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_level__message_has_error
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade__message_has_error
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade_category__message_has_error
+#: model:ir.model.fields,help:ssi_hr_employee.field_job_description__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan mengalami kesalahan pengiriman."
+
+#. module: ssi_hr_employee
+#: model:employee_competency,name:ssi_hr_employee.demo_employee_competency_initiative
+msgid "Initiative"
+msgstr "Inisiatif"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Institution"
+msgstr "Institusi"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__message_is_follower
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__message_is_follower
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__message_is_follower
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__message_is_follower
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__message_is_follower
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__message_is_follower
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__message_is_follower
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__message_is_follower
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Issued By"
+msgstr "Diterbitkan Oleh"
+
+#. module: ssi_hr_employee
+#: model:ir.actions.act_window,name:ssi_hr_employee.job_description_action
+#: model:ir.model,name:ssi_hr_employee.model_job_description
+#: model:ir.ui.menu,name:ssi_hr_employee.job_description_menu
+#: model:res.groups,name:ssi_hr_employee.job_description_group
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_job_view_form
+msgid "Job Description"
+msgstr "Deskripsi Pekerjaan"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job__job_description_ids
+msgid "Job Descriptions"
+msgstr "Deskripsi Pekerjaan"
+
+#. module: ssi_hr_employee
+#: model:ir.actions.act_window,name:ssi_hr_employee.hr_job_family_action
+#: model:ir.ui.menu,name:ssi_hr_employee.hr_job_family_menu
+msgid "Job Families"
+msgstr "Rumpun Jabatan"
+
+#. module: ssi_hr_employee
+#: model:ir.model,name:ssi_hr_employee.model_hr_job_family
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__name
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__job_family_id
+#: model:ir.ui.menu,name:ssi_hr_employee.job_family_modelling_configuration_menu
+#: model:res.groups,name:ssi_hr_employee.hr_job_family_group
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_job_family_level_view_search
+msgid "Job Family"
+msgstr "Rumpun Jabatan"
+
+#. module: ssi_hr_employee
+#: model:ir.model,name:ssi_hr_employee.model_hr_job_family_grade
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__name
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__job_family_grade_id
+#: model:res.groups,name:ssi_hr_employee.hr_job_family_grade_group
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_job_family_level_view_search
+msgid "Job Family Grade"
+msgstr "Grade Rumpun Jabatan"
+
+#. module: ssi_hr_employee
+#: model:ir.actions.act_window,name:ssi_hr_employee.hr_job_family_grade_action
+#: model:ir.ui.menu,name:ssi_hr_employee.hr_job_family_grade_menu
+msgid "Job Family Grades"
+msgstr "Grade Rumpun Jabatan"
+
+#. module: ssi_hr_employee
+#: model:ir.model,name:ssi_hr_employee.model_hr_job_family_level
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job__job_family_level_id
+#: model:res.groups,name:ssi_hr_employee.hr_job_family_level_group
+msgid "Job Family Level"
+msgstr "Level Rumpun Jabatan"
+
+#. module: ssi_hr_employee
+#: model:ir.actions.act_window,name:ssi_hr_employee.hr_job_family_level_action
+#: model:ir.ui.menu,name:ssi_hr_employee.hr_job_family_level_menu
+msgid "Job Family Levels"
+msgstr "Level Rumpun Jabatan"
+
+#. module: ssi_hr_employee
+#: model:ir.model,name:ssi_hr_employee.model_hr_job_grade
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__job_grade_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__job_grade_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__job_grade_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__name
+#: model:res.groups,name:ssi_hr_employee.hr_job_grade_group
+msgid "Job Grade"
+msgstr "Grade Jabatan"
+
+#. module: ssi_hr_employee
+#: model:ir.actions.act_window,name:ssi_hr_employee.hr_job_grade_category_action
+#: model:ir.ui.menu,name:ssi_hr_employee.hr_job_grade_category_menu
+msgid "Job Grade Categories"
+msgstr "Kategori Grade Jabatan"
+
+#. module: ssi_hr_employee
+#: model:ir.model,name:ssi_hr_employee.model_hr_job_grade_category
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__category_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__name
+#: model:res.groups,name:ssi_hr_employee.hr_job_grade_category_group
+msgid "Job Grade Category"
+msgstr "Kategori Grade Jabatan"
+
+#. module: ssi_hr_employee
+#: model:ir.actions.act_window,name:ssi_hr_employee.hr_job_grade_action
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__allowed_job_grade_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__allowed_job_grade_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__allowed_job_grade_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job__allowed_job_grade_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job__job_grade_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__job_grade_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__allowed_job_grade_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__job_grade_ids
+#: model:ir.ui.menu,name:ssi_hr_employee.hr_job_grade_menu
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_job_family_level_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_job_family_view_form
+msgid "Job Grades"
+msgstr "Grade Jabatan"
+
+#. module: ssi_hr_employee
+#: model:ir.model,name:ssi_hr_employee.model_hr_job
+msgid "Job Position"
+msgstr "Jabatan"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__date_join
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__date_join
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__date_join
+msgid "Join Date"
+msgstr "Tanggal Bergabung"
+
+#. module: ssi_hr_employee
+#: model:hr.job_grade,name:ssi_hr_employee.hr_job_grade_demo21
+msgid "Junior Manager"
+msgstr "Manajer Junior"
+
+#. module: ssi_hr_employee
+#: model:hr.job_grade,name:ssi_hr_employee.hr_job_grade_demo11
+msgid "Junior Staff"
+msgstr "Staf Junior"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Languages"
+msgstr "Bahasa"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency____last_update
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill____last_update
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base____last_update
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status____last_update
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job____last_update
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family____last_update
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade____last_update
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level____last_update
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade____last_update
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category____last_update
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__write_date
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__write_date
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__write_date
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__write_date
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__write_date
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__write_date
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__write_date
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__write_date
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_hr_employee
+#: model:employee_skill,name:ssi_hr_employee.demo_employee_skill_leadership
+msgid "Leadership"
+msgstr "Kepemimpinan"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__legal_address_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__legal_address_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__legal_address_id
+msgid "Legal Address"
+msgstr "Alamat Terdaftar"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_view_form
+msgid "Legal Information"
+msgstr "Informasi Legal"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_view_form
+msgid "Main"
+msgstr "Utama"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__main_job_description_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__main_job_description_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__main_job_description_ids
+msgid "Main Job Description"
+msgstr "Deskripsi Pekerjaan Utama"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Marital Status"
+msgstr "Status Pernikahan"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_competency__active
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_skill__active
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_employment_status__active
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family__active
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_grade__active
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_level__active
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade__active
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade_category__active
+#: model:ir.model.fields,help:ssi_hr_employee.field_job_description__active
+msgid ""
+"Master data status\n"
+"\n"
+"* Inactive data can not be selected when creating new transaction\n"
+"* Transaction with inactive master data can still be viewed\n"
+"* Set master data as inactive if master data no longger needed,\n"
+"but master data already used on transaction"
+msgstr ""
+"Status data master\n"
+"\n"
+"* Data tidak aktif tidak dapat dipilih saat membuat transaksi baru\n"
+"* Transaksi dengan data master tidak aktif tetap dapat dilihat\n"
+"* Atur data master menjadi tidak aktif jika data master tidak diperlukan lagi,\n"
+"namun data master sudah digunakan pada transaksi"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_competency__code
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_skill__code
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_employment_status__code
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family__code
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_grade__code
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_level__code
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade__code
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade_category__code
+#: model:ir.model.fields,help:ssi_hr_employee.field_job_description__code
+msgid ""
+"Master data unique identifier.\n"
+"\n"
+"* Fill with '/' if You do not need unique identifier\n"
+"* Click 'Generate Code' button to automatically assign code.\n"
+"  Sequence template mush be set to perform this action\n"
+"  Only master data with '/' code will be assign automatic code"
+msgstr ""
+"Pengenal unik data master.\n"
+"\n"
+"* Isi dengan '/' jika Anda tidak memerlukan pengenal unik\n"
+"* Klik tombol 'Buat Kode' untuk menetapkan kode secara otomatis.\n"
+"  Templat urutan harus diatur untuk melakukan tindakan ini\n"
+"  Hanya data master dengan kode '/' yang akan diberi kode otomatis"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_job_family_view_search
+msgid "Max Job Grade"
+msgstr "Grade Jabatan Maksimum"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__max_job_grade_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__max_job_grade_id
+msgid "Max. Grade"
+msgstr "Grade Maks."
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__message_has_error
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__message_has_error
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__message_has_error
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__message_has_error
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__message_has_error
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__message_has_error
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__message_has_error
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__message_has_error
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__message_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__message_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__message_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__message_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__message_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__message_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__message_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__message_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_hr_employee
+#: model:employee_skill,name:ssi_hr_employee.demo_employee_skill_excel
+msgid "Microsoft Excel"
+msgstr "Microsoft Excel"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_job_family_view_search
+msgid "Min Job Grade"
+msgstr "Grade Jabatan Minimum"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__min_job_grade_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__min_job_grade_id
+msgid "Min. Grade"
+msgstr "Grade Min."
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__month_work_longetivity
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__month_work_longetivity
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__month_work_longetivity
+msgid "Month Work Longetivity"
+msgstr "Masa Kerja (Bulan)"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_view_form
+msgid "Months"
+msgstr "Bulan"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_hr_employee
+#: model:ir.actions.server,name:ssi_hr_employee.hr_employee_self_action
+#: model:ir.ui.menu,name:ssi_hr_employee.hr_employee_self_menu
+msgid "My Employment Information"
+msgstr "Informasi Kepegawaian Saya"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__name
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__name
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__name
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_hr_employee
+#: model:employee_competency,name:ssi_hr_employee.demo_employee_competency_negotiation
+msgid "Negotiation"
+msgstr "Negosiasi"
+
+#. module: ssi_hr_employee
+#: model:employee_skill,name:ssi_hr_employee.demo_employee_skill_networking
+msgid "Networking Fundamentals"
+msgstr "Dasar-Dasar Jaringan"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__activity_summary
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__activity_summary
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__activity_summary
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__activity_summary
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__activity_summary
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__activity_summary
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__activity_summary
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__activity_summary
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__activity_type_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__activity_type_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__activity_type_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__activity_type_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__activity_type_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__activity_type_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__activity_type_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__activity_type_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__note
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__note
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__note
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__note
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__note
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__note
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__note
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__note
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__note
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah kesalahan"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_competency__message_needaction_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_skill__message_needaction_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_employment_status__message_needaction_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family__message_needaction_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_grade__message_needaction_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_level__message_needaction_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade__message_needaction_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade_category__message_needaction_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_job_description__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_competency__message_has_error_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_skill__message_has_error_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_employment_status__message_has_error_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family__message_has_error_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_grade__message_has_error_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_level__message_has_error_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade__message_has_error_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade_category__message_has_error_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_job_description__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_competency__message_unread_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_skill__message_unread_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_employment_status__message_unread_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family__message_unread_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_grade__message_unread_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_level__message_unread_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade__message_unread_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade_category__message_unread_counter
+#: model:ir.model.fields,help:ssi_hr_employee.field_job_description__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__organization_unit_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__organization_unit_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__organization_unit_id
+msgid "Organization Unit"
+msgstr "Unit Organisasi"
+
+#. module: ssi_hr_employee
+#: model:hr.employment_status,name:ssi_hr_employee.hr_employment_status_demo3
+msgid "Outsourcing"
+msgstr "Alih Daya"
+
+#. module: ssi_hr_employee
+#: model:hr.employment_status,name:ssi_hr_employee.hr_employment_status_demo1
+msgid "Permanent"
+msgstr "Tetap"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__date_permanent
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__date_permanent
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__date_permanent
+msgid "Permanent Date"
+msgstr "Tanggal Pengangkatan Tetap"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__legal_phone
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__legal_phone
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__legal_phone
+msgid "Phone"
+msgstr "Telepon"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Private Information"
+msgstr "Informasi Pribadi"
+
+#. module: ssi_hr_employee
+#: model:employee_skill,name:ssi_hr_employee.demo_employee_skill_problem_solving
+msgid "Problem Solving"
+msgstr "Pemecahan Masalah"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Professional Experiences"
+msgstr "Pengalaman Profesional"
+
+#. module: ssi_hr_employee
+#: model:employee_competency,name:ssi_hr_employee.demo_employee_competency_project_management
+msgid "Project Management"
+msgstr "Manajemen Proyek"
+
+#. module: ssi_hr_employee
+#: model:employee_skill,name:ssi_hr_employee.demo_employee_skill_python
+msgid "Python Programming"
+msgstr "Pemrograman Python"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__activity_user_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__activity_user_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__activity_user_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__activity_user_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__activity_user_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__activity_user_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__activity_user_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__activity_user_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna Penanggung Jawab"
+
+#. module: ssi_hr_employee
+#: model:employee_competency,name:ssi_hr_employee.demo_employee_competency_result_orientation
+msgid "Result Orientation"
+msgstr "Orientasi Hasil"
+
+#. module: ssi_hr_employee
+#: model:employee_skill,name:ssi_hr_employee.demo_employee_skill_sql
+msgid "SQL Database"
+msgstr "Basis Data SQL"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Save"
+msgstr "Simpan"
+
+#. module: ssi_hr_employee
+#: model:hr.job_grade,name:ssi_hr_employee.hr_job_grade_demo22
+msgid "Senior Manager"
+msgstr "Manajer Senior"
+
+#. module: ssi_hr_employee
+#: model:hr.job_grade,name:ssi_hr_employee.hr_job_grade_demo12
+msgid "Senior Staff"
+msgstr "Staf Senior"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__sequence
+msgid "Sequence"
+msgstr "Urutan"
+
+#. module: ssi_hr_employee
+#: model:ir.ui.menu,name:ssi_hr_employee.employee_skill_menu
+msgid "Skills"
+msgstr "Keahlian"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__legal_state_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__legal_state_id
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__legal_state_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_view_form
+msgid "State"
+msgstr "Status"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_competency__activity_state
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_skill__activity_state
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_employment_status__activity_state
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family__activity_state
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_grade__activity_state
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_level__activity_state
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade__activity_state
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade_category__activity_state
+#: model:ir.model.fields,help:ssi_hr_employee.field_job_description__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tanggal jatuh tempo sudah terlewat\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Terencana: Aktivitas mendatang."
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__legal_street
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__legal_street
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__legal_street
+msgid "Street"
+msgstr "Jalan"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_view_form
+msgid "Street..."
+msgstr "Jalan..."
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__legal_street2
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__legal_street2
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__legal_street2
+msgid "Street2"
+msgstr "Jalan 2"
+
+#. module: ssi_hr_employee
+#: model:employee_skill,name:ssi_hr_employee.demo_employee_skill_teamwork
+msgid "Teamwork"
+msgstr "Kerja Sama Tim"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__date_termination
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__date_termination
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__date_termination
+msgid "Termination Date"
+msgstr "Tanggal Pemberhentian"
+
+#. module: ssi_hr_employee
+#: model:employee_skill,name:ssi_hr_employee.demo_employee_skill_time_management
+msgid "Time Management"
+msgstr "Manajemen Waktu"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_competency__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_skill__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_employment_status__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_grade__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_level__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade_category__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_hr_employee.field_job_description__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada catatan."
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__message_unread
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__message_unread
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__message_unread
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__message_unread
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__message_unread
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__message_unread
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__message_unread
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__message_unread
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__message_unread
+msgid "Unread Messages"
+msgstr "Pesan yang Belum Dibaca"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan yang Belum Dibaca"
+
+#. module: ssi_hr_employee
+#: model:employee_skill,name:ssi_hr_employee.demo_employee_skill_git
+msgid "Version Control (Git)"
+msgstr "Kontrol Versi (Git)"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_competency__website_message_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_employee_skill__website_message_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employment_status__website_message_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family__website_message_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_grade__website_message_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_family_level__website_message_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade__website_message_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_job_grade_category__website_message_ids
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_job_description__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_competency__website_message_ids
+#: model:ir.model.fields,help:ssi_hr_employee.field_employee_skill__website_message_ids
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_employment_status__website_message_ids
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family__website_message_ids
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_grade__website_message_ids
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_family_level__website_message_ids
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade__website_message_ids
+#: model:ir.model.fields,help:ssi_hr_employee.field_hr_job_grade_category__website_message_ids
+#: model:ir.model.fields,help:ssi_hr_employee.field_job_description__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_view_form
+msgid "Work Longetivity"
+msgstr "Masa Kerja"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_self_view_form
+msgid "Work Permit"
+msgstr "Izin Kerja"
+
+#. module: ssi_hr_employee
+#: code:addons/ssi_hr_employee/models/hr_job_family.py:0
+#: code:addons/ssi_hr_employee/models/hr_job_family_level.py:0
+#, python-format
+msgid "Wrong Max Min Grade"
+msgstr "Grade Maksimum dan Minimum salah"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__year_work_longetivity
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__year_work_longetivity
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__year_work_longetivity
+msgid "Year Work Longetivity"
+msgstr "Masa Kerja (Tahun)"
+
+#. module: ssi_hr_employee
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_view_form
+msgid "Years"
+msgstr "Tahun"
+
+#. module: ssi_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee__legal_zip
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_base__legal_zip
+#: model:ir.model.fields,field_description:ssi_hr_employee.field_hr_employee_public__legal_zip
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee.hr_employee_view_form
+msgid "ZIP"
+msgstr "Kode Pos"

@@ -84,6 +84,14 @@ odoo.define("ssi_hr_employee.hr_employee_tour", function (require) {
                 },
             },
             {
+                content: "Additional Job Positions field is displayed",
+                trigger:
+                    ".o_notebook .tab-pane.active .o_field_widget[name='additional_job_ids']",
+                run: function () {
+                    // Assertion only.
+                },
+            },
+            {
                 content: "Join Date field is displayed",
                 trigger:
                     ".o_notebook .tab-pane.active .o_field_widget[name='date_join']",

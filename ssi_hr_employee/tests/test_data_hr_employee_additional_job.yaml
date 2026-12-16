@@ -1,0 +1,158 @@
+scenarios:
+  - name: "Additional Job - Positive and Inverse Count"
+    steps:
+      - step: "Create main job"
+        action: "create"
+        model: "hr.job"
+        save_as: "job_main"
+        values:
+          name: "AJ Main Job 1"
+
+      - step: "Create additional job A"
+        action: "create"
+        model: "hr.job"
+        save_as: "job_a"
+        values:
+          name: "AJ Additional Job A1"
+
+      - step: "Create additional job B"
+        action: "create"
+        model: "hr.job"
+        save_as: "job_b"
+        values:
+          name: "AJ Additional Job B1"
+
+      - step: "Create employee with main job and two additional jobs"
+        action: "create"
+        model: "hr.employee"
+        save_as: "emp"
+        values:
+          name: "AJ Employee 1"
+          job_id: "REC: job_main.id"
+          additional_job_ids:
+            "EVAL: [(6, 0, [registry['job_a'].id, registry['job_b'].id])]"
+
+      - step: "Assert employee holds both additional jobs"
+        action: "assert"
+        target: "emp"
+        asserts:
+          additional_job_ids:
+            type: "m2m"
+            check: "exact"
+            expected_records:
+              - "REC: job_a"
+              - "REC: job_b"
+
+      - step: "Assert additional job A has one additional employee"
+        action: "assert"
+        target: "job_a"
+        asserts:
+          additional_employee_ids:
+            type: "m2m"
+            check: "exact"
+            expected_records:
+              - "REC: emp"
+          additional_employee_count:
+            type: "value"
+            expected: 1
+
+      - step: "Assert additional job B has one additional employee"
+        action: "assert"
+        target: "job_b"
+        asserts:
+          additional_employee_count:
+            type: "value"
+            expected: 1
+
+      - step: "Assert main job has no additional employee"
+        action: "assert"
+        target: "job_main"
+        asserts:
+          additional_employee_count:
+            type: "value"
+            expected: 0
+
+  - name: "Additional Job - Main Job Rejected in Additional Jobs"
+    steps:
+      - step: "Create main job"
+        action: "create"
+        model: "hr.job"
+        save_as: "job_main"
+        values:
+          name: "AJ Main Job 2"
+
+      - step: "Create additional job"
+        action: "create"
+        model: "hr.job"
+        save_as: "job_a"
+        values:
+          name: "AJ Additional Job A2"
+
+      - step: "Create employee with a valid additional job"
+        action: "create"
+        model: "hr.employee"
+        save_as: "emp"
+        values:
+          name: "AJ Employee 2"
+          job_id: "REC: job_main.id"
+          additional_job_ids: "EVAL: [(6, 0, [registry['job_a'].id])]"
+
+      - step: "Adding the main job to the additional jobs is rejected"
+        action: "write"
+        target: "emp"
+        expect_error:
+          type: "ValidationError"
+          message_contains: "The main job is also listed as an additional job position"
+        values:
+          additional_job_ids: "EVAL: [(4, registry['job_main'].id)]"
+
+      - step: "Changing the main job to an additional job is rejected"
+        action: "write"
+        target: "emp"
+        expect_error:
+          type: "ValidationError"
+          message_contains: "The main job is also listed as an additional job position"
+        values:
+          job_id: "REC: job_a.id"
+
+  - name: "Additional Job - Search by Additional Job"
+    steps:
+      - step: "Create additional job"
+        action: "create"
+        model: "hr.job"
+        save_as: "job_a"
+        values:
+          name: "AJ Additional Job A3"
+
+      - step: "Create employee holding the additional job"
+        action: "create"
+        model: "hr.employee"
+        save_as: "emp_holder"
+        values:
+          name: "AJ Employee Holder"
+          additional_job_ids: "EVAL: [(6, 0, [registry['job_a'].id])]"
+
+      - step: "Create employee without the additional job"
+        action: "create"
+        model: "hr.employee"
+        save_as: "emp_other"
+        values:
+          name: "AJ Employee Other"
+
+      - step: "Search employees by additional job"
+        action: "search"
+        model: "hr.employee"
+        domain:
+          - ["additional_job_ids", "in", ["REC: job_a.id"]]
+        save_as: "found"
+        expect_count: 1
+
+      - step: "Assert only the holder is found"
+        action: "assert"
+        target: "emp_holder"
+        asserts:
+          additional_job_ids:
+            type: "m2m"
+            check: "contains"
+            expected_records:
+              - "REC: job_a"

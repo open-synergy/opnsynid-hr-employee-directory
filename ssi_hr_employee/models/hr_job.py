@@ -2,7 +2,7 @@
 # Copyright 2022 PT. Simetri Sinergi Indonesia
 # License LGPL-3.0 or later (http://www.gnu.org/licenses/lgpl).
 
-from odoo import api, fields, models
+from odoo import _, api, fields, models
 
 
 class HrJob(models.Model):  # pylint: disable=too-few-public-methods
@@ -54,6 +54,51 @@ class HrJob(models.Model):  # pylint: disable=too-few-public-methods
         column1="job_position_id",
         column2="job_description",
     )
+
+    additional_employee_ids = fields.Many2many(
+        string="Additional Employees",
+        comodel_name="hr.employee",
+        relation="rel_employee_2_additional_job",
+        column1="job_id",
+        column2="employee_id",
+        readonly=True,
+        help="Employees holding this job position as an additional job "
+        "position. Maintained from the employee form.",
+    )
+    additional_employee_count = fields.Integer(
+        string="Additional Employee Count",
+        compute="_compute_additional_employee_count",
+        compute_sudo=True,
+        store=False,
+        help="Number of employees holding this job position as an "
+        "additional job position.",
+    )
+
+    @api.depends("additional_employee_ids")
+    def _compute_additional_employee_count(self):
+        """Count the employees holding this job as an additional job.
+
+        Set ``additional_employee_count`` to the number of
+        ``additional_employee_ids``.
+        """
+        for job in self:
+            result = len(job.additional_employee_ids)
+            job.additional_employee_count = result
+
+    def action_view_additional_employee(self):
+        """Open the employees holding this job as an additional job.
+
+        :return: ``ir.actions.act_window`` on ``hr.employee`` filtered by
+            ``additional_job_ids``
+        """
+        self.ensure_one()
+        return {
+            "type": "ir.actions.act_window",
+            "name": _("Additional Employees"),
+            "res_model": "hr.employee",
+            "view_mode": "tree,form",
+            "domain": [("additional_job_ids", "in", self.ids)],
+        }
 
     def onchange_job_family_level_id(self, job_family_level_id):
         """Build the onchange result for a job family level change.

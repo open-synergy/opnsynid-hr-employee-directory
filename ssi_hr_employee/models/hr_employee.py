@@ -7,7 +7,7 @@ from datetime import date
 from dateutil.relativedelta import relativedelta
 
 from odoo import _, api, fields, models
-from odoo.exceptions import UserError
+from odoo.exceptions import UserError, ValidationError
 
 
 class HrEmployeeBase(models.AbstractModel):
@@ -218,3 +218,53 @@ class HrEmployeeBase(models.AbstractModel):
                 )
                 if record.date_contract_end < record.date_contract_start:
                     raise UserError(strWarning)
+
+
+class HrEmployee(models.Model):
+    # Extension of hr.employee: additional job positions held next to the
+    # main job position (``job_id``), without a validity period.
+    _inherit = "hr.employee"
+
+    additional_job_ids = fields.Many2many(
+        string="Additional Job Positions",
+        comodel_name="hr.job",
+        relation="rel_employee_2_additional_job",
+        column1="employee_id",
+        column2="job_id",
+        help="Job positions held by the employee in addition to the main "
+        "job position. The main job position cannot be listed here.",
+    )
+
+    @api.constrains("job_id", "additional_job_ids")
+    def _check_additional_job_not_main(self):
+        """Reject employees whose main job is also an additional job.
+
+        :raises ValidationError: when the condition method returns False
+        """
+        for employee in self.sudo():
+            if not employee._check_additional_job_not_main_condition():
+                error_message = (
+                    _(
+                        """
+Context: Create or update an employee
+Database ID: %s
+Problem: The main job is also listed as an additional job position
+Solution: Remove the main job from the additional job positions
+"""
+                    )
+                    % (employee.id,)
+                )
+                raise ValidationError(error_message)
+
+    def _check_additional_job_not_main_condition(self):
+        """Tell whether the main job is absent from the additional jobs.
+
+        Extension point: override to relax or tighten the rule without
+        touching the error message.
+
+        :return: True when valid; never raises
+        """
+        self.ensure_one()
+        if not self.job_id:
+            return True
+        return self.job_id not in self.additional_job_ids

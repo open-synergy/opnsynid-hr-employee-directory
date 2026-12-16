@@ -23,6 +23,7 @@
                         domain="[('id','in',allowed_job_grade_ids)]"
                     />
                     <field name="employment_status_id" />
+                    <field name="additional_job_ids" widget="many2many_tags" />
                 </xpath>
                 <xpath expr="//field[@name='job_id']" position="before">
                     <field name="date_join" />
@@ -83,6 +84,19 @@
                         <!-- </group> -->
                         <field name="legal_phone" />
                     </group>
+                </xpath>
+            </data>
+        </field>
+    </record>
+
+    <record id="hr_employee_view_search" model="ir.ui.view">
+        <field name="name">search hr.employee</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_filter" />
+        <field name="arch" type="xml">
+            <data>
+                <xpath expr="//field[@name='job_id']" position="after">
+                    <field name="additional_job_ids" />
                 </xpath>
             </data>
         </field>

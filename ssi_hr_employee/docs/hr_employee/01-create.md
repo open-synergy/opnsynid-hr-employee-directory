@@ -16,6 +16,9 @@ are optional.
   - **Job Grade**: Select the job grade of the employee. Only the job grades of the
     selected **Job Position** can be chosen, so select **Job Position** first.
   - **Employment Status**: Select the employment status of the employee.
+  - **Additional Job Positions**: Select one or more job positions that the employee
+    holds in addition to the **Job Position**. The **Job Position** itself cannot be
+    selected here.
   - **Join Date**, **Termination Date**, **Permanent Date**, **Contract Start Date**,
     **Contract End Date**: Enter the employment dates of the employee. **Contract End
     Date** must not be earlier than **Contract Start Date**.
@@ -29,6 +32,8 @@ are optional.
 ## Modified Validation
 
 - Saving fails when **Contract End Date** is earlier than **Contract Start Date**.
+- Saving fails when the **Job Position** is also selected in **Additional Job
+  Positions**.
 
 ## Additional Post-Condition
 

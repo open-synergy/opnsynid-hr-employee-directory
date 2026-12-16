@@ -15,6 +15,21 @@ class TestHrEmployee(YamlTransactionCase):
         """Run the HR employee YAML scenarios."""
         self.run_yaml_scenario("test_data_hr_employee.yaml")
 
+    def test_hr_employee_additional_job(self):
+        """Run the additional job position YAML scenarios."""
+        self.run_yaml_scenario("test_data_hr_employee_additional_job.yaml")
+
+    def test_action_view_additional_employee(self):
+        """Assert the action returned by ``action_view_additional_employee``.
+
+        Pure Python - trigger P1 (L-01: the ``call`` action discards the
+        return value, so YAML cannot assert the returned action).
+        """
+        job = self.env["hr.job"].create({"name": "AJ Action Job"})
+        result = job.action_view_additional_employee()
+        self.assertEqual(result["res_model"], "hr.employee")
+        self.assertIn(("additional_job_ids", "in", job.ids), result["domain"])
+
     def test_job_family_level_name_get(self):
         """Assert the display name returned by ``name_get``.
 

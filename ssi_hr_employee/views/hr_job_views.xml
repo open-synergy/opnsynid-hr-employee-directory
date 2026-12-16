@@ -38,6 +38,20 @@
                         domain="[('id','in',allowed_job_grade_ids)]"
                     />
                 </xpath>
+                <xpath expr="//div[@name='button_box']" position="inside">
+                    <button
+                        name="action_view_additional_employee"
+                        type="object"
+                        class="oe_stat_button"
+                        icon="fa-users"
+                    >
+                        <field
+                            name="additional_employee_count"
+                            widget="statinfo"
+                            string="Additional Employees"
+                        />
+                    </button>
+                </xpath>
                 <xpath expr="//notebook" position="inside">
                     <page name="job_desc" string="Job Description">
                         <field name="job_description_ids" />

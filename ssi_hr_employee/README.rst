@@ -78,6 +78,18 @@ To install this module, you need to:
 5.  Search For *HR Employee Extend*
 6.  Install the module
 
+Usage
+=====
+
+To hold more than one job position:
+
+1.  Open the employee form and go to the *HR Settings* tab
+2.  Select one or more job positions in *Additional Job Positions*
+3.  The main *Job Position* cannot be selected as an additional job position
+4.  Open a job position to see, with the *Additional Employees* smart button,
+    the employees holding it as an additional job position
+5.  Search employees by *Additional Job Positions* in the employee search box
+
 Bug Tracker
 ===========
 
